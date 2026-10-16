@@ -26,7 +26,7 @@ int main() {
 	case 7:
 	      printf("Chu nhat"); break ;
 	default:
-	     printf("loi ");	 break; 	 	  
+	     printf("loi ");	 	 	  
 }
   return 0;
 }
